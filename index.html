@@ -1,84 +1,139 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ur">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AlNoorCraft - Premium Saving Boxes</title>
+<title>Al Noor Craft - Handmade With Love</title>
 <style>
-  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-  body{background:#0a0a0a;color:#fff;text-align:center}
-  header{padding:30px 15px;background:#000;border-bottom:2px solid #d4af37}
-  header h1{color:#d4af37;font-size:38px;letter-spacing:2px}
-  header p{color:#f5e6a8;margin-top:8px}
-  .badge{background:#d4af37;color:#000;display:inline-block;padding:6px 15px;border-radius:20px;font-weight:bold;margin-top:12px;font-size:14px}
-  .container{max-width:1000px;margin:auto;padding:20px 15px 50px}
-  h2{color:#d4af37;margin:25px 0 15px;font-size:26px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-  .card{background:#141414;border:1px solid #d4af37;border-radius:15px;overflow:hidden;padding-bottom:18px}
-  .card img{width:100%;height:280px;object-fit:cover}
-  .card h3{color:#fff;margin:12px 10px 5px;font-size:19px}
-  .card p{color:#bbb;font-size:14px;margin:0 12px}
-  .price{color:#d4af37;font-size:22px;font-weight:bold;margin:10px 0}
-  .free{color:#7CFC00;font-size:13px;font-weight:bold}
-  .btn{display:inline-block;background:#d4af37;color:#000;text-decoration:none;padding:11px 22px;border-radius:25px;font-weight:bold;margin-top:10px}
-  .whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
-  footer{padding:20px;background:#000;border-top:1px solid #d4af37;color:#aaa;font-size:13px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#fff8f0;color:#333}
+header{background:#6b3a2a;color:white;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header h1{font-size:22px}
+header h1 span{color:#ffcc70}
+.hero{background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=1200');background-size:cover;background-position:center;color:white;text-align:center;padding:70px 20px}
+.hero h2{font-size:32px;margin-bottom:10px}
+.hero p{margin-bottom:20px}
+.hero button{background:#ffcc70;border:none;padding:12px 25px;border-radius:25px;font-weight:bold;cursor:pointer}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px;padding:20px}
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 15px rgba(0,0,0,.1);text-align:center;padding-bottom:12px}
+.card img{width:100%;height:160px;object-fit:cover}
+.card h3{font-size:16px;margin:10px 5px 5px}
+.card p{color:#6b3a2a;font-weight:bold}
+.card button{background:#6b3a2a;color:white;border:none;padding:8px 15px;border-radius:20px;margin-top:8px;cursor:pointer}
+.cart{position:fixed;bottom:0;left:0;right:0;background:white;box-shadow:0 -3px 15px rgba(0,0,0,.15);padding:15px;display:none;max-height:85vh;overflow:auto}
+.cart input,.cart textarea{width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:10px}
+.cart button{width:100%;padding:13px;border:none;border-radius:10px;font-weight:bold;cursor:pointer}
+#orderBtn{background:#25D366;color:white;font-size:16px}
+#cartBar{position:fixed;bottom:15px;left:15px;right:15px;background:#6b3a2a;color:white;padding:14px;border-radius:15px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+#cartBar button{background:#ffcc70;border:none;padding:8px 18px;border-radius:20px;font-weight:bold}
 </style>
 </head>
 <body>
-<header>
-  <h1>ALNOORCRAFT</h1>
-  <p>Premium Wooden Saving Boxes - Apne Sapne Save Karo</p>
-  <div class="badge">✨ FREE DELIVERY ALL PAKISTAN ✨</div>
-</header>
-<div class="container">
-  <h2>Our Best Selling Boxes</h2>
-  <div class="grid">
-    <div class="card">
-      <img src="mobile.jpg.jpeg">
-      <h3>Mobile Saving Box - 50,000</h3>
-      <p>Wooden Premium Quality - Mobile Design</p>
-      <div class="price">1200 Rs</div>
-      <div class="free">FREE Delivery</div>
-      <a class="btn" href="https://wa.me/923248956624?text=Assalam-o-Alaikum!%20Mujhe%20Mobile%20Saving%20Box%20(50,000)%20-%201200%20Rs%20order%20karna%20hai.">Order on WhatsApp</a>
-    </div>
-    <div class="card">
-      <img src="200k.jpg.jpeg">
-      <h3>Saving Box - 200,000</h3>
-      <p>Wooden Premium Quality - 200K Target</p>
-      <div class="price">830 Rs</div>
-      <div class="free">FREE Delivery</div>
-      <a class="btn" href="https://wa.me/923248956624?text=Assalam-o-Alaikum!%20Mujhe%20Saving%20Box%20200,000%20-%20830%20Rs%20order%20karna%20hai.">Order on WhatsApp</a>
-    </div>
-    <div class="card">
-      <img src="300k.jpg.jpeg">
-      <h3>Saving Box - 300,000</h3>
-      <p>Wooden Premium Quality - 300K Target</p>
-      <div class="price">850 Rs</div>
-      <div class="free">FREE Delivery</div>
-      <a class="btn" href="https://wa.me/923248956624?text=Assalam-o-Alaikum!%20Mujhe%20Saving%20Box%20300,000%20-%20850%20Rs%20order%20karna%20hai.">Order on WhatsApp</a>
-    </div>
-    <div class="card">
-      <img src="umrah.jpg.jpeg">
-      <h3>Umrah Saving Box - 250,000</h3>
-      <p>Umrah Ka Sapna - Premium Wooden Box</p>
-      <div class="price">850 Rs</div>
-      <div class="free">FREE Delivery</div>
-      <a class="btn" href="https://wa.me/923248956624?text=Assalam-o-Alaikum!%20Mujhe%20Umrah%20Saving%20Box%20-%20850%20Rs%20order%20karna%20hai.">Order on WhatsApp</a>
-    </div>
-    <div class="card">
-      <img src="100k.jpg.jpeg">
-      <h3>Saving Box - 100,000</h3>
-      <p>Wooden Premium Quality - 100K Target</p>
-      <div class="price">830 Rs</div>
-      <div class="free">FREE Delivery</div>
-      <a class="btn" href="https://wa.me/923248956624?text=Assalam-o-Alaikum!%20Mujhe%20Saving%20Box%20100,000%20-%20830%20Rs%20order%20karna%20hai.">Order on WhatsApp</a>
-    </div>
-  </div>
-  <h2 style="margin-top:40px">How To Order?</h2>
-  <p style="color:#ccc;line-height:1.7">1. Apna pasandeeda box choose karein<br>2. Order on WhatsApp par click karein<br>3. Apna Naam + Address bhej dein<br>4. Cash on Delivery - FREE Delivery</p>
+
+<header><h1>✨ Al Noor <span>Craft</span></h1><span>Handmade ❤️</span></header>
+
+<div class="hero">
+<h2>Handmade With Love</h2>
+<p>Beautiful Crafts • Best Quality • Cash on Delivery</p>
+<button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Shop Now 🛍️</button>
 </div>
-<a class="whatsapp" href="https://wa.me/923248956624?text=Assalam-o-Alaikum!%20AlNoorCraft%20Website%20se%20message%20kar%20rahi%20hun.">💬 WhatsApp</a>
-<footer>AlNoorCraft | WhatsApp: 03248956624 | FREE Delivery All Pakistan<br>© 2026 AlNoorCraft - All Rights Reserved</footer>
+
+<div class="products" id="shop"></div>
+
+<div id="cartBar" style="display:none">
+<span id="cartText">🛒 0 Items</span>
+<button onclick="openCart()">View Cart</button>
+</div>
+
+<div class="cart" id="cartBox">
+<h3>🛒 Your Order</h3>
+<div id="cartItems"></div>
+<h4 id="total">Total: Rs 0</h4>
+<input id="cName" placeholder="Apna Naam *">
+<input id="cPhone" placeholder="WhatsApp Number *">
+<textarea id="cAddress" placeholder="Mukamal Address *"></textarea>
+<input id="cCity" placeholder="Sheher">
+<button id="orderBtn" onclick="placeOrder()">✅ Order Confirm Karein - WhatsApp + Firebase</button>
+<button onclick="closeCart()" style="background:#eee;margin-top:8px">Band Karein</button>
+<p id="msg" style="text-align:center;margin-top:10px;color:green;font-weight:bold"></p>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+import { getFirestore, collection, addDoc } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBx6i6xZvRLnqPpl15a_rGV3LFfDVBKbTU",
+  authDomain: "alnoorcraft-f03cd.firebaseapp.com",
+  projectId: "alnoorcraft-f03cd",
+  storageBucket: "alnoorcraft-f03cd.firebasestorage.app",
+  messagingSenderId: "178838276122",
+  appId: "1:178838276122:web:3ce02586cd2222ae3fa9a3"
+};
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+const products = [
+ {name:"Handmade Wall Hanging",price:1499,img:"https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=600"},
+ {name:"Crochet Flower Basket",price:999,img:"https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600"},
+ {name:"Resin Coaster Set (4)",price:1299,img:"https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=600"},
+ {name:"Handmade Candle Set",price:899,img:"https://images.unsplash.com/photo-1603006905003-be475563bc59?w=600"},
+ {name:"Embroidery Hoop Art",price:1799,img:"https://images.unsplash.com/photo-1584589167171-541ce45f1eea?w=600"},
+ {name:"Macrame Wall Decor",price:1999,img:"https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=600"},
+];
+let cart = [];
+const shop = document.getElementById('shop');
+products.forEach((p,i)=>{
+ shop.innerHTML += `<div class="card"><img src="${p.img}"><h3>${p.name}</h3><p>Rs ${p.price}</p><button onclick="addToCart(${i})">Add to Cart 🛒</button></div>`;
+});
+window.addToCart = (i)=>{
+ cart.push(products[i]);
+ updateCart();
+ alert(products[i].name + " add ho gaya!");
+};
+function updateCart(){
+ let total = cart.reduce((s,p)=>s+p.price,0);
+ document.getElementById('cartText').innerText = `🛒 ${cart.length} Items - Rs ${total}`;
+ document.getElementById('cartBar').style.display = cart.length ? 'flex':'none';
+ document.getElementById('total').innerText = `Total: Rs ${total}`;
+ document.getElementById('cartItems').innerHTML = cart.map((p,i)=>`<p>${i+1}. ${p.name} - Rs ${p.price}</p>`).join('');
+}
+window.openCart = ()=>{ document.getElementById('cartBox').style.display='block'; };
+window.closeCart = ()=>{ document.getElementById('cartBox').style.display='none'; };
+
+window.placeOrder = async ()=>{
+ const name = document.getElementById('cName').value.trim();
+ const phone = document.getElementById('cPhone').value.trim();
+ const address = document.getElementById('cAddress').value.trim();
+ const city = document.getElementById('cCity').value.trim();
+ if(!name || !phone || !address){ alert("Please Naam, Number aur Address likhein!"); return; }
+ if(cart.length===0){ alert("Cart khaali hai!"); return; }
+ let total = cart.reduce((s,p)=>s+p.price,0);
+ let itemsText = cart.map(p=>`• ${p.name} - Rs ${p.price}`).join('\n');
+ const orderData = {
+   customerName: name,
+   phone: phone,
+   address: address,
+   city: city,
+   items: cart,
+   total: total,
+   status: "New",
+   createdAt: new Date().toISOString()
+ };
+ document.getElementById('msg').innerText = "Order save ho raha hai...";
+ try{
+   await addDoc(collection(db, "orders"), orderData);
+   document.getElementById('msg').innerText = "✅ Order Save Ho Gaya!";
+ }catch(e){
+   console.log(e);
+   document.getElementById('msg').innerText = "Firebase me masla, WhatsApp par bhej rahe hain...";
+ }
+ // WhatsApp - Yahan apna number daalo
+ let myWhatsApp = "923248956624"; // <-- APNA NUMBER YAHAN LIKHO 92 ke saath
+ let msg = `*NEW ORDER - Al Noor Craft*%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Address:* ${address}, ${city}%0A%0A*Items:*%0A${itemsText}%0A%0A*Total: Rs ${total}*`;
+ window.open(`https://wa.me/${myWhatsApp}?text=${msg}`, '_blank');
+ cart = []; updateCart(); closeCart();
+};
+</script>
 </body>
 </html>
